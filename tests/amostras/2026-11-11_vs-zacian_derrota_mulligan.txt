@@ -1,0 +1,45 @@
+Setup
+GiovanniKA chose heads for the opening coin flip.
+GiovanniKA won the coin toss.
+GiovanniKA decided to go first.
+GiovanniKA drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Hilda, Switch, Growing Grass Energy, Handheld Fan, Lumiose City, Boss's Orders, Spiky Energy
+Oponente9 drew 7 cards for the opening hand.
+- 7 drawn cards.
+GiovanniKA took a mulligan.
+- Cards revealed from Mulligan 1
+   • Hilda, Switch, Growing Grass Energy, Handheld Fan, Lumiose City, Boss's Orders, Spiky Energy
+Oponente9 took a mulligan.
+- Cards revealed from Mulligan 1
+   • Precious Trolley, Basic Metal Energy, Basic Metal Energy, Team Rocket's Petrel, Boss's Orders, Basic Metal Energy, Basic Metal Energy
+GiovanniKA played Azurill to the Active Spot.
+Oponente9 played Hop's Zacian ex to the Active Spot.
+
+GiovanniKA's Turn
+GiovanniKA drew Lillie's Determination.
+GiovanniKA ended their turn.
+
+Oponente9's Turn
+Oponente9 drew a card.
+Oponente9 played Hop's Snorlax to the Bench.
+Oponente9 played Beldum to the Bench.
+Oponente9 played Poké Pad.
+- Oponente9 drew Beldum.
+- Oponente9 shuffled their deck.
+Oponente9 played Beldum to the Bench.
+Oponente9 played Team Rocket's Petrel.
+- Oponente9 drew Hop's Choice Band.
+- Oponente9 shuffled their deck.
+Oponente9 attached Hop's Choice Band to Hop's Zacian ex in the Active Spot.
+Oponente9's Hop's Zacian ex used Insta-Strike on GiovanniKA’s Azurill for 90 damage.
+- Damage breakdown:
+   • Base damage: 30 damage
+   • (Ability) Extra Helpings: 30 damage
+   • (Pokémon Tool) Hop's Choice Band: 30 damage
+   • Total damage: 90 damage
+
+GiovanniKA's Azurill was Knocked Out!
+Oponente9 took a Prize card.
+A card was added to Oponente9's hand.
+Knocked Out with no Benched Pokémon. Oponente9 wins.

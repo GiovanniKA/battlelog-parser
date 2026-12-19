@@ -1,0 +1,92 @@
+Setup
+Oponente12 chose tails for the opening coin flip.
+GiovanniKA won the coin toss.
+GiovanniKA decided to go second.
+Oponente12 drew 7 cards for the opening hand.
+- 7 drawn cards.
+GiovanniKA drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Jumbo Ice Cream, Crustle, Hero's Cape, Lillie's Determination, Team Rocket's Petrel, Jumbo Ice Cream, Growing Grass Energy
+GiovanniKA took a mulligan.
+- Cards revealed from Mulligan 1
+   • Jumbo Ice Cream, Crustle, Hero's Cape, Lillie's Determination, Team Rocket's Petrel, Jumbo Ice Cream, Growing Grass Energy
+Oponente12 drew 1 more card because GiovanniKA took at least 1 mulligan.
+- Oponente12 drew a card.
+Oponente12 played Mega Kangaskhan ex to the Active Spot.
+GiovanniKA played Azurill to the Active Spot.
+
+Oponente12's Turn
+Oponente12 drew a card.
+Oponente12 attached Basic Fire Energy to Mega Kangaskhan ex in the Active Spot.
+Oponente12's Mega Kangaskhan ex used Run Errand.
+- Oponente12 drew 2 cards.
+Oponente12 played Dwebble to the Bench.
+Oponente12 ended their turn.
+
+GiovanniKA's Turn
+GiovanniKA drew Tasty Rice Ball.
+GiovanniKA played Dwebble to the Bench.
+GiovanniKA attached Growing Grass Energy to Dwebble on the Bench.
+GiovanniKA played Team Rocket's Petrel.
+- GiovanniKA drew Hero's Cape.
+- GiovanniKA shuffled their deck.
+GiovanniKA attached Hero's Cape to Dwebble on the Bench.
+GiovanniKA's Azurill used Bouncy-Bounce Charge.
+- GiovanniKA attached Spiky Energy to Dwebble on the Bench.
+- GiovanniKA shuffled their deck.
+
+Oponente12's Turn
+Oponente12 drew a card.
+Oponente12's Mega Kangaskhan ex used Run Errand.
+- Oponente12 drew 2 cards.
+Oponente12 attached Mist Energy to Mega Kangaskhan ex in the Active Spot.
+Oponente12 ended their turn.
+
+GiovanniKA's Turn
+GiovanniKA drew Tasty Rice Ball.
+GiovanniKA played Lillie's Determination.
+- GiovanniKA shuffled 4 cards into their deck.
+   • Mega Kangaskhan ex, Tasty Rice Ball, Tasty Rice Ball, Tasty Rice Ball
+- GiovanniKA drew 8 cards.
+   • Crustle, Ultra Ball, Mega Kangaskhan ex, Mega Kangaskhan ex, Tasty Rice Ball, Team Rocket's Petrel, Eri, Team Rocket's Petrel
+GiovanniKA evolved Dwebble to Crustle on the Bench.
+GiovanniKA played Ultra Ball.
+- GiovanniKA discarded 2 cards.
+   • Mega Kangaskhan ex, Mega Kangaskhan ex
+- GiovanniKA drew Dwebble.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Dwebble to the Bench.
+GiovanniKA's Azurill used Bouncy-Bounce Charge.
+- GiovanniKA attached Spiky Energy to Crustle on the Bench.
+- GiovanniKA shuffled their deck.
+
+Oponente12's Turn
+Oponente12 drew a card.
+Oponente12's Mega Kangaskhan ex used Run Errand.
+- Oponente12 drew 2 cards.
+Oponente12 attached Spiky Energy to Dwebble on the Bench.
+Oponente12 played Crispin.
+- Oponente12 drew Basic Grass Energy.
+- Oponente12 attached Basic Psychic Energy to Mega Kangaskhan ex in the Active Spot.
+- Oponente12 shuffled their deck.
+Oponente12's Mega Kangaskhan ex used Rapid-Fire Combo on GiovanniKA’s Azurill for 300 damage.
+- Damage breakdown:
+   • Base damage: 200 damage
+   • 2 heads: 100 damage
+   • Total damage: 300 damage
+
+- Oponente12 flipped 3 coins, and 2 landed on heads.
+GiovanniKA's Azurill was Knocked Out!
+Oponente12 took a Prize card.
+A card was added to Oponente12's hand.
+GiovanniKA's Crustle is now in the Active Spot.
+
+GiovanniKA's Turn
+GiovanniKA drew Pokégear 3.0.
+GiovanniKA played Pokégear 3.0.
+- GiovanniKA drew Boss's Orders.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Boss's Orders.
+- Oponente12's Dwebble was switched with Oponente12's Mega Kangaskhan ex to become the Active Pokémon.
+Oponente12's Dwebble is now in the Active Spot.
+Opponent conceded. GiovanniKA wins.

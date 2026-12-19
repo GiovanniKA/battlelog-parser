@@ -1,0 +1,214 @@
+Setup
+Oponente6 chose heads for the opening coin flip.
+Oponente6 won the coin toss.
+Oponente6 decided to go first.
+Oponente6 drew 7 cards for the opening hand.
+- 7 drawn cards.
+GiovanniKA drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Buddy-Buddy Poffin, Team Rocket's Petrel, Mega Kangaskhan ex, Lillie's Determination, Growing Grass Energy, Boss's Orders, Lillie's Determination
+Oponente6 played Iron Thorns ex to the Active Spot.
+GiovanniKA played Mega Kangaskhan ex to the Active Spot.
+
+Oponente6's Turn
+Oponente6 drew a card.
+Oponente6 attached Basic Lightning Energy to Iron Thorns ex in the Active Spot.
+Oponente6 ended their turn.
+
+GiovanniKA's Turn
+GiovanniKA drew Mist Energy.
+GiovanniKA played Buddy-Buddy Poffin.
+- GiovanniKA drew 2 cards and played them to the Bench.
+   • Dwebble, Dwebble
+- GiovanniKA shuffled their deck.
+GiovanniKA attached Growing Grass Energy to Dwebble on the Bench.
+GiovanniKA played Team Rocket's Petrel.
+- GiovanniKA drew Hero's Cape.
+- GiovanniKA shuffled their deck.
+GiovanniKA attached Hero's Cape to Dwebble on the Bench.
+GiovanniKA ended their turn.
+
+Oponente6's Turn
+Oponente6 drew a card.
+Oponente6 attached Basic Fire Energy to Iron Thorns ex in the Active Spot.
+Oponente6 played Crushing Hammer.
+- Oponente6 flipped a coin and it landed on tails.
+Oponente6 played Aarune.
+- Oponente6 drew 3 cards.
+   • Legendary Pyroduct, Legendary Pyroduct, Judge
+- Oponente6 shuffled their deck.
+Oponente6 ended their turn.
+
+GiovanniKA's Turn
+GiovanniKA drew Lillie's Determination.
+GiovanniKA attached Mist Energy to Dwebble on the Bench.
+GiovanniKA played Lillie's Determination.
+- GiovanniKA shuffled 3 cards into their deck.
+   • Lillie's Determination, Boss's Orders, Lillie's Determination
+- GiovanniKA drew 8 cards.
+   • Pokégear 3.0, Spiky Energy, Mist Energy, Tasty Rice Ball, Jumbo Ice Cream, Boss's Orders, Crustle, Hilda
+GiovanniKA evolved Dwebble to Crustle on the Bench.
+GiovanniKA ended their turn.
+
+Oponente6's Turn
+Oponente6 drew a card.
+Oponente6 attached Legendary Pyroduct to Legendary Pyroduct.
+Oponente6 played Legendary Pyroduct to the Stadium spot.
+Oponente6 attached Mist Energy to Iron Thorns ex in the Active Spot.
+Oponente6 played Pokémon Catcher.
+- Oponente6 flipped a coin and it landed on heads.
+- GiovanniKA's Crustle was switched with GiovanniKA's Mega Kangaskhan ex to become the Active Pokémon.
+GiovanniKA's Crustle is now in the Active Spot.
+Oponente6 played Judge.
+- Oponente6 shuffled 3 cards into their deck.
+- GiovanniKA shuffled 7 cards into their deck.
+   • Pokégear 3.0, Spiky Energy, Mist Energy, Tasty Rice Ball, Jumbo Ice Cream, Boss's Orders, Hilda
+- Oponente6 drew 4 cards.
+- GiovanniKA drew 4 cards.
+   • Lillie's Determination, Tasty Rice Ball, Tasty Rice Ball, Mega Kangaskhan ex
+Oponente6 attached Handheld Fan to Iron Thorns ex in the Active Spot.
+Oponente6's Iron Thorns ex used Volt Cyclone on GiovanniKA’s Crustle for 140 damage.
+
+GiovanniKA's Turn
+GiovanniKA drew Mega Kangaskhan ex.
+GiovanniKA played Tasty Rice Ball.
+- GiovanniKA's Crustle healed 30 damage.
+GiovanniKA played Tasty Rice Ball.
+- GiovanniKA's Crustle healed 60 damage.
+GiovanniKA played Lillie's Determination.
+- GiovanniKA shuffled 2 cards into their deck.
+   • Mega Kangaskhan ex, Mega Kangaskhan ex
+- GiovanniKA drew 8 cards.
+   • Boss's Orders, Pokégear 3.0, Pokégear 3.0, Team Rocket's Petrel, Crustle, Team Rocket's Petrel, Spiky Energy, Lillie's Determination
+GiovanniKA evolved Dwebble to Crustle on the Bench.
+GiovanniKA attached Spiky Energy to Crustle in the Active Spot.
+GiovanniKA's Crustle used Superb Scissors on Oponente6’s Iron Thorns ex for 120 damage.
+Handheld Fan was activated.
+- GiovanniKA attached Growing Grass Energy to Mega Kangaskhan ex on the Bench.
+
+Oponente6's Turn
+Oponente6 drew a card.
+Oponente6 played Judge.
+- Oponente6 shuffled 3 cards into their deck.
+- GiovanniKA shuffled 6 cards into their deck.
+   • Boss's Orders, Pokégear 3.0, Pokégear 3.0, Team Rocket's Petrel, Team Rocket's Petrel, Lillie's Determination
+- Oponente6 drew 4 cards.
+- GiovanniKA drew 4 cards.
+   • Team Rocket's Petrel, Mega Kangaskhan ex, Festival Grounds, Boss's Orders
+Oponente6 attached Voltaic Lightning Energy to Iron Thorns ex in the Active Spot.
+Oponente6's Iron Thorns ex used Volt Cyclone on GiovanniKA’s Crustle for 160 damage.
+- Damage breakdown:
+   • Base damage: 140 damage
+   • (Energy) Voltaic Lightning Energy: 20 damage
+   • Total damage: 160 damage
+
+Spiky Energy was activated.
+- Oponente6 put 2 damage counters on GiovanniKA's Iron Thorns ex.
+
+GiovanniKA's Turn
+GiovanniKA drew Pokégear 3.0.
+GiovanniKA played Festival Grounds to the Stadium spot.
+- Oponente6 discarded Legendary Pyroduct.
+- Legendary Pyroduct was discarded from Oponente6's Legendary Pyroduct.
+GiovanniKA played Team Rocket's Petrel.
+- GiovanniKA drew Hilda.
+- GiovanniKA shuffled their deck.
+GiovanniKA ended their turn.
+
+Oponente6's Turn
+Oponente6 drew a card.
+Oponente6 played Iron Thorns ex to the Bench.
+Oponente6 attached Mist Energy to Iron Thorns ex on the Bench.
+Oponente6 played Team Rocket's Petrel.
+- Oponente6 drew Lillie's Determination.
+- Oponente6 shuffled their deck.
+Oponente6 ended their turn.
+
+GiovanniKA's Turn
+GiovanniKA drew Spiky Energy.
+GiovanniKA played Hilda.
+- GiovanniKA drew 2 cards.
+   • Crustle, Growing Grass Energy
+- GiovanniKA shuffled their deck.
+GiovanniKA attached Growing Grass Energy to Crustle in the Active Spot.
+GiovanniKA's Crustle used Superb Scissors on Oponente6’s Iron Thorns ex for 120 damage.
+Oponente6's Iron Thorns ex was Knocked Out!
+- 5 cards were discarded from Oponente6's Iron Thorns ex.
+   • Basic Lightning Energy, Basic Fire Energy, Mist Energy, Voltaic Lightning Energy, Handheld Fan
+Handheld Fan was activated.
+- GiovanniKA attached Mist Energy to Crustle on the Bench.
+GiovanniKA took 2 Prize cards.
+Team Rocket's Petrel was added to GiovanniKA's hand.
+Hilda was added to GiovanniKA's hand.
+Oponente6's Iron Thorns ex is now in the Active Spot.
+
+Oponente6's Turn
+Oponente6 drew a card.
+Oponente6 played Lillie's Determination.
+- Oponente6 shuffled 2 cards into their deck.
+- Oponente6 drew 8 cards.
+Oponente6 attached Voltaic Lightning Energy to Iron Thorns ex in the Active Spot.
+Oponente6 attached Handheld Fan to Iron Thorns ex in the Active Spot.
+Oponente6 played Pokégear 3.0.
+- Oponente6 drew Aarune.
+- Oponente6 shuffled their deck.
+Oponente6 played Nighttime Mine to the Stadium spot.
+- GiovanniKA discarded Festival Grounds.
+Oponente6 ended their turn.
+
+GiovanniKA's Turn
+GiovanniKA drew Team Rocket's Factory.
+GiovanniKA attached Spiky Energy to Crustle in the Active Spot.
+GiovanniKA played Team Rocket's Petrel.
+- GiovanniKA drew Tasty Rice Ball.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Team Rocket's Factory to the Stadium spot.
+- Oponente6 discarded Nighttime Mine.
+GiovanniKA played Team Rocket's Factory.
+- GiovanniKA drew 2 cards.
+   • Pokégear 3.0, Lillie's Determination
+GiovanniKA's Crustle used Superb Scissors on Oponente6’s Iron Thorns ex for 120 damage.
+Handheld Fan was activated.
+- GiovanniKA attached Growing Grass Energy to Crustle on the Bench.
+
+Oponente6's Turn
+Oponente6 drew a card.
+Oponente6 played Nighttime Mine to the Stadium spot.
+- GiovanniKA discarded Team Rocket's Factory.
+Oponente6 played Boss's Orders.
+- GiovanniKA's Mega Kangaskhan ex was switched with GiovanniKA's Crustle to become the Active Pokémon.
+GiovanniKA's Mega Kangaskhan ex is now in the Active Spot.
+Oponente6 attached Voltaic Lightning Energy to Iron Thorns ex in the Active Spot.
+Oponente6's Iron Thorns ex used Volt Cyclone on GiovanniKA’s Mega Kangaskhan ex for 180 damage.
+- Damage breakdown:
+   • Base damage: 140 damage
+   • (Energy) Voltaic Lightning Energy: 20 damage
+   • (Energy) Voltaic Lightning Energy: 20 damage
+   • Total damage: 180 damage
+
+
+GiovanniKA's Turn
+GiovanniKA drew Jumbo Ice Cream.
+GiovanniKA played Pokégear 3.0.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Pokégear 3.0.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Lillie's Determination.
+- GiovanniKA shuffled 6 cards into their deck.
+   • Mega Kangaskhan ex, Boss's Orders, Crustle, Hilda, Tasty Rice Ball, Jumbo Ice Cream
+- GiovanniKA drew 6 cards.
+   • Jumbo Ice Cream, Mega Kangaskhan ex, Jumbo Ice Cream, Switch, Zinnia's Trust, Spiky Energy
+GiovanniKA attached Spiky Energy to Crustle on the Bench.
+GiovanniKA played Switch.
+- GiovanniKA's Crustle was switched with GiovanniKA's Mega Kangaskhan ex to become the Active Pokémon.
+GiovanniKA's Crustle is now in the Active Spot.
+GiovanniKA's Crustle used Superb Scissors on Oponente6’s Iron Thorns ex for 120 damage.
+Oponente6's Iron Thorns ex was Knocked Out!
+- 4 cards were discarded from Oponente6's Iron Thorns ex.
+   • Mist Energy, Voltaic Lightning Energy, Voltaic Lightning Energy, Handheld Fan
+Handheld Fan was activated.
+- GiovanniKA attached Growing Grass Energy to Mega Kangaskhan ex on the Bench.
+GiovanniKA took 2 Prize cards.
+Growing Grass Energy was added to GiovanniKA's hand.
+Mega Kangaskhan ex was added to GiovanniKA's hand.
+No Benched Pokémon for backup. GiovanniKA wins.

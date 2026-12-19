@@ -1,0 +1,373 @@
+Setup
+Oponente3 chose tails for the opening coin flip.
+GiovanniKA won the coin toss.
+GiovanniKA decided to go second.
+Oponente3 drew 7 cards for the opening hand.
+- 7 drawn cards.
+GiovanniKA drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Ultra Ball, Mega Kangaskhan ex, Pokégear 3.0, Switch, Pokégear 3.0, Growing Grass Energy, Pokégear 3.0
+Oponente3 played Wimpod to the Active Spot.
+GiovanniKA played Mega Kangaskhan ex to the Active Spot.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3 played Wimpod to the Bench.
+Oponente3 played Buddy-Buddy Poffin.
+- Oponente3 drew 2 cards and played them to the Bench.
+   • Dunsparce, Dunsparce
+- Oponente3 shuffled their deck.
+Oponente3 attached Growing Grass Energy to Wimpod in the Active Spot.
+Oponente3 ended their turn.
+
+GiovanniKA's Turn
+GiovanniKA drew Dwebble.
+GiovanniKA played Dwebble to the Bench.
+GiovanniKA's Mega Kangaskhan ex used Run Errand.
+- GiovanniKA drew 2 cards.
+   • Crustle, Boss's Orders
+GiovanniKA attached Growing Grass Energy to Dwebble on the Bench.
+GiovanniKA played Pokégear 3.0.
+- GiovanniKA drew Zinnia's Trust.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Pokégear 3.0.
+- GiovanniKA drew Lillie's Determination.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Pokégear 3.0.
+- GiovanniKA drew Team Rocket's Petrel.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Team Rocket's Petrel.
+- GiovanniKA drew Hero's Cape.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Ultra Ball.
+- GiovanniKA discarded 2 cards.
+   • Zinnia's Trust, Boss's Orders
+- GiovanniKA drew Azurill.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Azurill to the Bench.
+GiovanniKA attached Hero's Cape to Dwebble on the Bench.
+GiovanniKA ended their turn.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3 evolved Dunsparce to Dudunsparce on the Bench.
+Oponente3 played Lillie's Determination.
+- Oponente3 shuffled 3 cards into their deck.
+- Oponente3 drew 8 cards.
+Oponente3 played Dudunsparce.
+- Oponente3 drew 3 cards.
+- Oponente3 shuffled 2 cards into their deck.
+   • Dudunsparce, Dunsparce
+Oponente3 attached Growing Grass Energy to Wimpod on the Bench.
+Oponente3 evolved Wimpod to Mega Golisopod ex on the Bench.
+Oponente3 played Risky Ruins to the Stadium spot.
+Oponente3's Wimpod used Ram on GiovanniKA’s Mega Kangaskhan ex for 10 damage.
+
+GiovanniKA's Turn
+GiovanniKA drew Boss's Orders.
+GiovanniKA evolved Dwebble to Crustle on the Bench.
+GiovanniKA's Mega Kangaskhan ex used Run Errand.
+- GiovanniKA drew 2 cards.
+   • Eri, Team Rocket's Petrel
+GiovanniKA played Switch.
+- GiovanniKA's Azurill was switched with GiovanniKA's Mega Kangaskhan ex to become the Active Pokémon.
+GiovanniKA's Azurill is now in the Active Spot.
+GiovanniKA played Lillie's Determination.
+- GiovanniKA shuffled 3 cards into their deck.
+   • Boss's Orders, Eri, Team Rocket's Petrel
+- GiovanniKA drew 8 cards.
+   • Hilda, Lillie's Determination, Mist Energy, Spiky Energy, Jumbo Ice Cream, Eri, Boss's Orders, Jumbo Ice Cream
+GiovanniKA attached Spiky Energy to Crustle on the Bench.
+GiovanniKA's Azurill used Bouncy-Bounce Charge.
+- GiovanniKA attached Growing Grass Energy to Crustle on the Bench.
+- GiovanniKA shuffled their deck.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3 played Ultra Ball.
+- Oponente3 discarded 2 cards.
+   • Lillie's Determination, Lillie's Determination
+- Oponente3 drew Munkidori.
+- Oponente3 shuffled their deck.
+Oponente3 played Munkidori to the Bench.
+Risky Ruins was activated.
+- Oponente3 put 2 damage counters on Oponente3's Munkidori.
+Oponente3 played Hilda.
+- Oponente3 drew 2 cards.
+   • Dudunsparce, Basic Darkness Energy
+- Oponente3 shuffled their deck.
+Oponente3 evolved Dunsparce to Dudunsparce on the Bench.
+Oponente3 attached Basic Darkness Energy to Munkidori on the Bench.
+Oponente3 played Dudunsparce.
+- Oponente3 drew 3 cards.
+- Oponente3 shuffled 2 cards into their deck.
+   • Dudunsparce, Dunsparce
+Oponente3 played Munkidori to the Bench.
+Risky Ruins was activated.
+- Oponente3 put 2 damage counters on Oponente3's Munkidori.
+Oponente3's Munkidori used Adrena-Brain.
+- Oponente3 moved 2 damage counters from Oponente3's Munkidori to Oponente3's Azurill.
+Oponente3's Wimpod used Ram on GiovanniKA’s Azurill for 10 damage.
+GiovanniKA's Azurill was Knocked Out!
+Oponente3 took a Prize card.
+A card was added to Oponente3's hand.
+GiovanniKA's Crustle is now in the Active Spot.
+
+GiovanniKA's Turn
+GiovanniKA drew Lillie's Determination.
+GiovanniKA attached Mist Energy to Mega Kangaskhan ex on the Bench.
+GiovanniKA played Eri.
+- Oponente3 discarded 2 cards.
+   • Ultra Ball, Switch
+GiovanniKA's Crustle used Superb Scissors on Oponente3’s Wimpod for 120 damage.
+Oponente3's Wimpod was Knocked Out!
+Growing Grass Energy was discarded from Oponente3's Wimpod.
+GiovanniKA took a Prize card.
+Jumbo Ice Cream was added to GiovanniKA's hand.
+Oponente3's Mega Golisopod ex is now in the Active Spot.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3 played Judge.
+- Oponente3 shuffled 6 cards into their deck.
+- GiovanniKA shuffled 7 cards into their deck.
+   • Hilda, Lillie's Determination, Jumbo Ice Cream, Boss's Orders, Jumbo Ice Cream, Lillie's Determination, Jumbo Ice Cream
+- Oponente3 drew 4 cards.
+- GiovanniKA drew 4 cards.
+   • Mega Kangaskhan ex, Team Rocket's Petrel, Growing Grass Energy, Tasty Rice Ball
+Oponente3's Munkidori used Adrena-Brain.
+- Oponente3 moved 2 damage counters from Oponente3's Munkidori to Oponente3's Crustle.
+Oponente3 attached Growing Grass Energy to Mega Golisopod ex in the Active Spot.
+Oponente3 ended their turn.
+
+GiovanniKA's Turn
+GiovanniKA drew Hilda.
+GiovanniKA attached Growing Grass Energy to Crustle in the Active Spot.
+GiovanniKA's Crustle used Superb Scissors on Oponente3’s Mega Golisopod ex for 120 damage.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3 attached Growing Grass Energy to Mega Golisopod ex in the Active Spot.
+Oponente3 played Crispin.
+- Oponente3 drew Basic Grass Energy.
+- Oponente3 attached Basic Darkness Energy to Munkidori on the Bench.
+- Oponente3 shuffled their deck.
+Oponente3's Munkidori used Adrena-Brain.
+- Oponente3 moved 3 damage counters from Oponente3's Mega Golisopod ex to Oponente3's Crustle.
+Oponente3's Munkidori used Adrena-Brain.
+- Oponente3 moved 3 damage counters from Oponente3's Mega Golisopod ex to Oponente3's Crustle.
+Oponente3 ended their turn.
+
+GiovanniKA's Turn
+GiovanniKA drew Crustle.
+GiovanniKA played Team Rocket's Petrel.
+- GiovanniKA drew Boss's Orders.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Tasty Rice Ball.
+- GiovanniKA's Crustle healed 30 damage.
+GiovanniKA ended their turn.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3 played Boss's Orders.
+- GiovanniKA's Mega Kangaskhan ex was switched with GiovanniKA's Crustle to become the Active Pokémon.
+GiovanniKA's Mega Kangaskhan ex is now in the Active Spot.
+Oponente3's Munkidori used Adrena-Brain.
+- Oponente3 moved 3 damage counters from Oponente3's Mega Golisopod ex to Oponente3's Crustle.
+Oponente3's Munkidori used Adrena-Brain.
+- Oponente3 moved 3 damage counters from Oponente3's Mega Golisopod ex to Oponente3's Crustle.
+Oponente3's Mega Golisopod ex used Quadruple Hold on GiovanniKA’s Mega Kangaskhan ex for 160 damage.
+Mist Energy was activated.
+- Effects of Quadruple Hold did not affect Mega Kangaskhan ex.
+
+GiovanniKA's Turn
+GiovanniKA drew Hilda.
+GiovanniKA played Hilda.
+- GiovanniKA drew 2 cards.
+   • Crustle, Mist Energy
+- GiovanniKA shuffled their deck.
+GiovanniKA attached Mist Energy to Mega Kangaskhan ex in the Active Spot.
+GiovanniKA's Mega Kangaskhan ex used Run Errand.
+- GiovanniKA drew 2 cards.
+   • Tasty Rice Ball, Mega Kangaskhan ex
+GiovanniKA ended their turn.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3 played Poké Pad.
+- Oponente3 drew Dunsparce.
+- Oponente3 shuffled their deck.
+Oponente3 played Dunsparce to the Bench.
+Risky Ruins was activated.
+- Oponente3 put 2 damage counters on Oponente3's Dunsparce.
+Oponente3's Munkidori used Adrena-Brain.
+- Oponente3 moved 2 damage counters from Oponente3's Dunsparce to Oponente3's Crustle.
+Oponente3's Mega Golisopod ex used Quadruple Hold on GiovanniKA’s Mega Kangaskhan ex for 160 damage.
+Mist Energy was activated.
+- Effects of Quadruple Hold did not affect Mega Kangaskhan ex.
+GiovanniKA's Mega Kangaskhan ex was Knocked Out!
+- 2 cards were discarded from GiovanniKA's Mega Kangaskhan ex.
+   • Mist Energy, Mist Energy
+Oponente3 took 3 Prize cards.
+A card was added to Oponente3's hand.
+A card was added to Oponente3's hand.
+A card was added to Oponente3's hand.
+GiovanniKA's Crustle is now in the Active Spot.
+
+GiovanniKA's Turn
+GiovanniKA drew Boss's Orders.
+GiovanniKA played Tasty Rice Ball.
+- GiovanniKA's Crustle healed 60 damage.
+GiovanniKA played Hilda.
+- GiovanniKA drew Growing Grass Energy.
+- GiovanniKA shuffled their deck.
+GiovanniKA attached Growing Grass Energy to Crustle in the Active Spot.
+GiovanniKA ended their turn.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3 played Dunsparce to the Bench.
+Risky Ruins was activated.
+- Oponente3 put 2 damage counters on Oponente3's Dunsparce.
+Oponente3 played Dunsparce to the Bench.
+Risky Ruins was activated.
+- Oponente3 put 2 damage counters on Oponente3's Dunsparce.
+Oponente3's Munkidori used Adrena-Brain.
+- Oponente3 moved 2 damage counters from Oponente3's Dunsparce to Oponente3's Crustle.
+Oponente3's Munkidori used Adrena-Brain.
+- Oponente3 moved 2 damage counters from Oponente3's Dunsparce to Oponente3's Crustle.
+Oponente3's Mega Golisopod ex used Quadruple Hold on GiovanniKA’s Crustle for 0 damage.
+- Damage breakdown:
+   • Base damage: 160 damage
+   • Total damage: 0 damage
+
+GiovanniKA's Crustle used Mysterious Rock Inn.
+- Damage to Crustle was prevented.
+
+GiovanniKA's Turn
+GiovanniKA drew Lillie's Determination.
+GiovanniKA played Boss's Orders.
+- Oponente3's Munkidori was switched with Oponente3's Mega Golisopod ex to become the Active Pokémon.
+Oponente3's Munkidori is now in the Active Spot.
+GiovanniKA's Crustle used Superb Scissors on Oponente3’s Munkidori for 120 damage.
+Oponente3's Munkidori was Knocked Out!
+Basic Darkness Energy was discarded from Oponente3's Munkidori.
+GiovanniKA took a Prize card.
+Tasty Rice Ball was added to GiovanniKA's hand.
+Oponente3's Dunsparce is now in the Active Spot.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3 played Ultra Ball.
+- Oponente3 discarded 2 cards.
+   • Risky Ruins, Basic Grass Energy
+- Oponente3 drew Dudunsparce ex.
+- Oponente3 shuffled their deck.
+Oponente3 evolved Dunsparce to Dudunsparce ex in the Active Spot.
+Oponente3 attached Ignition Energy to Dudunsparce ex in the Active Spot.
+Oponente3's Dudunsparce ex used Destructive Drill on GiovanniKA’s Crustle for 150 damage.
+Spiky Energy was activated.
+- Oponente3 put 2 damage counters on GiovanniKA's Dudunsparce ex.
+Ignition Energy was activated.
+- Ignition Energy was discarded from Oponente3's Dudunsparce ex.
+
+GiovanniKA's Turn
+GiovanniKA drew Spiky Energy.
+GiovanniKA attached Spiky Energy to Crustle in the Active Spot.
+GiovanniKA played Tasty Rice Ball.
+- GiovanniKA's Crustle healed 90 damage.
+GiovanniKA played Boss's Orders.
+- Oponente3's Munkidori was switched with Oponente3's Dudunsparce ex to become the Active Pokémon.
+Oponente3's Munkidori is now in the Active Spot.
+GiovanniKA's Crustle used Superb Scissors on Oponente3’s Munkidori for 120 damage.
+Oponente3's Munkidori was Knocked Out!
+Basic Darkness Energy was discarded from Oponente3's Munkidori.
+GiovanniKA took a Prize card.
+Buddy-Buddy Poffin was added to GiovanniKA's hand.
+Oponente3's Dunsparce is now in the Active Spot.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3 retreated Dunsparce to the Bench.
+Oponente3's Dudunsparce ex is now in the Active Spot.
+Oponente3 attached Ignition Energy to Dudunsparce ex in the Active Spot.
+Oponente3 attached Hero's Cape to Dudunsparce ex in the Active Spot.
+Oponente3 played Lillie's Determination.
+- Oponente3 drew 6 cards.
+Oponente3 played Poké Pad.
+- Oponente3 drew Dudunsparce.
+- Oponente3 shuffled their deck.
+Oponente3 evolved Dunsparce to Dudunsparce on the Bench.
+Oponente3 played Poké Pad.
+- Oponente3 drew Dudunsparce.
+- Oponente3 shuffled their deck.
+Oponente3 evolved Dunsparce to Dudunsparce on the Bench.
+Oponente3 played Night Stretcher.
+- Oponente3 moved Oponente3's Munkidori to their hand.
+Oponente3 played Munkidori to the Bench.
+Risky Ruins was activated.
+- Oponente3 put 2 damage counters on Oponente3's Munkidori.
+Oponente3 played Special Red Card.
+- GiovanniKA shuffled their hand.
+- GiovanniKA put 6 cards on the bottom of their deck.
+   • Mega Kangaskhan ex, Crustle, Crustle, Lillie's Determination, Buddy-Buddy Poffin, Mega Kangaskhan ex
+- GiovanniKA drew 3 cards.
+   • Xerosic's Machinations, Tasty Rice Ball, Lillie's Determination
+Oponente3's Dudunsparce used Run Away Draw.
+- Oponente3 drew 3 cards.
+- Oponente3 shuffled 2 cards into their deck.
+   • Dudunsparce, Dunsparce
+Oponente3 played Night Stretcher.
+- Oponente3 moved Oponente3's Basic Darkness Energy to their hand.
+Oponente3's Dudunsparce ex used Destructive Drill on GiovanniKA’s Crustle for 150 damage.
+Spiky Energy was activated.
+- Oponente3 put 2 damage counters on GiovanniKA's Dudunsparce ex.
+- Oponente3 put 2 damage counters on GiovanniKA's Dudunsparce ex.
+Ignition Energy was activated.
+- Ignition Energy was discarded from Oponente3's Dudunsparce ex.
+
+GiovanniKA's Turn
+GiovanniKA drew Spiky Energy.
+GiovanniKA played Tasty Rice Ball.
+- GiovanniKA's Crustle healed 120 damage.
+GiovanniKA attached Spiky Energy to Crustle in the Active Spot.
+GiovanniKA played Lillie's Determination.
+- GiovanniKA shuffled Xerosic's Machinations into their deck.
+- GiovanniKA drew 6 cards.
+   • Lillie's Determination, Crustle, Team Rocket's Factory, Festival Grounds, Team Rocket's Petrel, Mega Kangaskhan ex
+GiovanniKA played Festival Grounds to the Stadium spot.
+- Oponente3 discarded Risky Ruins.
+GiovanniKA's Crustle used Superb Scissors on Oponente3’s Dudunsparce ex for 120 damage.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3 played Risky Ruins to the Stadium spot.
+- GiovanniKA discarded Festival Grounds.
+Oponente3 played Hilda.
+- Oponente3 drew 2 cards.
+   • Dudunsparce, Basic Grass Energy
+- Oponente3 shuffled their deck.
+Oponente3 attached Basic Darkness Energy to Munkidori on the Bench.
+Oponente3's Munkidori used Adrena-Brain.
+- Oponente3 moved 3 damage counters from Oponente3's Dudunsparce ex to Oponente3's Crustle.
+Oponente3 ended their turn.
+
+GiovanniKA's Turn
+GiovanniKA drew Dwebble.
+GiovanniKA played Team Rocket's Factory to the Stadium spot.
+- Oponente3 discarded Risky Ruins.
+GiovanniKA played Team Rocket's Petrel.
+- GiovanniKA drew Jumbo Ice Cream.
+- GiovanniKA shuffled their deck.
+GiovanniKA played Team Rocket's Factory.
+- GiovanniKA drew 2 cards.
+   • Mega Kangaskhan ex, Switch
+GiovanniKA played Jumbo Ice Cream.
+- GiovanniKA's Crustle healed 80 damage.
+GiovanniKA's Crustle used Superb Scissors on Oponente3’s Dudunsparce ex for 120 damage.
+
+Oponente3's Turn
+Oponente3 drew a card.
+Oponente3's Munkidori used Adrena-Brain.
+- Oponente3 moved 3 damage counters from Oponente3's Dudunsparce ex to Oponente3's Crustle.
+Opponent conceded. GiovanniKA wins.

@@ -1,0 +1,107 @@
+Setup
+Oponente1 chose heads for the opening coin flip.
+Oponente1 won the coin toss.
+Oponente1 decided to go first.
+Oponente1 drew 7 cards for the opening hand.
+- 7 drawn cards.
+GiovanniKA drew 7 cards for the opening hand.
+- 7 drawn cards.
+   • Dwebble, Jumbo Ice Cream, Spiky Energy, Jumbo Ice Cream, Boss's Orders, Mist Energy, Dwebble
+Oponente1 played Fan Rotom to the Active Spot.
+Oponente1 played Dunsparce to the Bench.
+Oponente1 played Abra to the Bench.
+GiovanniKA played Dwebble to the Active Spot.
+
+Oponente1's Turn
+Oponente1 drew a card.
+Oponente1 played Buddy-Buddy Poffin.
+- Oponente1 drew 2 cards and played them to the Bench.
+   • Abra, Abra
+- Oponente1 shuffled their deck.
+Oponente1's Fan Rotom used Fan Call.
+- Oponente1 drew 3 cards.
+   • Dunsparce, Pikipek, Pikipek
+- Oponente1 shuffled their deck.
+Oponente1 played Dunsparce to the Bench.
+Oponente1 ended their turn.
+
+GiovanniKA's Turn
+GiovanniKA drew Growing Grass Energy.
+GiovanniKA played Dwebble to the Bench.
+GiovanniKA attached Mist Energy to Dwebble on the Bench.
+GiovanniKA ended their turn.
+
+Oponente1's Turn
+Oponente1 drew a card.
+Oponente1 evolved Abra to Kadabra on the Bench.
+Oponente1's Kadabra used Psychic Draw.
+- Oponente1 drew 2 cards.
+Oponente1 played Poké Pad.
+- Oponente1 drew Dudunsparce.
+- Oponente1 shuffled their deck.
+Oponente1 evolved Dunsparce to Dudunsparce on the Bench.
+Oponente1 played Dudunsparce.
+- Oponente1 drew 3 cards.
+- Oponente1 shuffled 2 cards into their deck.
+   • Dudunsparce, Dunsparce
+Oponente1 played Pikipek to the Bench.
+Oponente1 attached Telepathic Psychic Energy to Fan Rotom in the Active Spot.
+Oponente1 played Battle Cage to the Stadium spot.
+Oponente1 played Boss's Orders.
+- GiovanniKA's Dwebble was switched with GiovanniKA's Dwebble to become the Active Pokémon.
+GiovanniKA's Dwebble is now in the Active Spot.
+Oponente1 played Poké Pad.
+- Oponente1 drew Kadabra.
+- Oponente1 shuffled their deck.
+Oponente1 evolved Abra to Kadabra on the Bench.
+Oponente1's Kadabra used Psychic Draw.
+- Oponente1 drew 2 cards.
+Oponente1's Fan Rotom used Assault Landing on GiovanniKA’s Dwebble for 70 damage.
+- Damage breakdown:
+   • Base damage: 70 damage
+   • Damage: 70 damage
+   • Total damage: 70 damage
+
+GiovanniKA's Dwebble was Knocked Out!
+Mist Energy was discarded from GiovanniKA's Dwebble.
+Oponente1 took a Prize card.
+A card was added to Oponente1's hand.
+GiovanniKA's Dwebble is now in the Active Spot.
+
+GiovanniKA's Turn
+GiovanniKA drew Crustle.
+GiovanniKA attached Growing Grass Energy to Dwebble in the Active Spot.
+GiovanniKA played Boss's Orders.
+- Oponente1's Abra was switched with Oponente1's Fan Rotom to become the Active Pokémon.
+Oponente1's Abra is now in the Active Spot.
+GiovanniKA's Dwebble used Ascension.
+- GiovanniKA evolved Dwebble to Crustle in the Active Spot.
+- GiovanniKA shuffled their deck.
+
+Oponente1's Turn
+Oponente1 drew a card.
+Oponente1 played Dawn.
+- Oponente1 drew 3 cards.
+   • Dunsparce, Dudunsparce, Alakazam
+- Oponente1 shuffled their deck.
+Oponente1 evolved Dunsparce to Dudunsparce on the Bench.
+Oponente1 played Dudunsparce.
+- Oponente1 drew 3 cards.
+- Oponente1 shuffled 2 cards into their deck.
+   • Dudunsparce, Dunsparce
+Oponente1 played Dunsparce to the Bench.
+Oponente1 evolved Kadabra to Alakazam on the Bench.
+Oponente1's Alakazam used Psychic Draw.
+- Oponente1 drew 3 cards.
+Oponente1 attached Basic Psychic Energy to Alakazam on the Bench.
+Oponente1's Abra used Teleporter.
+- Oponente1 shuffled Abra into their deck.
+Oponente1's Alakazam is now in the Active Spot.
+Oponente1's Alakazam used Powerful Hand.
+- Oponente1 put 26 damage counters on Oponente1's Crustle.
+GiovanniKA's Crustle was Knocked Out!
+- 2 cards were discarded from GiovanniKA's Crustle.
+   • Growing Grass Energy, Dwebble
+Oponente1 took a Prize card.
+A card was added to Oponente1's hand.
+Knocked Out with no Benched Pokémon. Oponente1 wins.
