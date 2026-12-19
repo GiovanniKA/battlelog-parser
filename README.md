@@ -2,7 +2,7 @@
 
 Lê o Battle Log do Pokémon TCG Live, o texto que o jogo exporta no fim de cada partida, e devolve dados prontos para usar: quem jogou, quem começou, resultado e motivo, turnos, prizes, mulligans, mão inicial, jogadas, Pokémon do oponente e cartas vistas. Python puro, sem dependências.
 
-Extraído do projeto de análise de partidas do mesmo autor, onde o parser lê as partidas que alimentam as estatísticas de deck.
+Extraído do [tcg-battlelog](https://github.com/GiovanniKA/tcg-battlelog), o projeto de análise de partidas do mesmo autor, que continua com a própria cópia do leitor para rodar sem instalar nada.
 
 ## Usar
 
@@ -54,5 +54,9 @@ python3 -m unittest discover -s tests -t .
 ```
 
 Projeto de fã, sem vínculo com The Pokémon Company.
+
+## Licença
+
+MIT, veja [LICENSE](LICENSE).
 
 Feito com o [Claude Code](https://claude.com/claude-code): as decisões e as regras são minhas, e o código foi escrito com a IA.
