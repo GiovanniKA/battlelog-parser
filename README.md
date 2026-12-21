@@ -1,6 +1,6 @@
 # battlelog-parser
 
-Lê o Battle Log do Pokémon TCG Live, o texto que o jogo exporta no fim de cada partida, e devolve dados prontos: quem jogou, quem começou, resultado e motivo, turnos, prizes, mulligans, mão inicial, jogadas, Pokémon do oponente e cartas vistas. Python puro, sem dependências. Extraído do [tcg-battlelog](https://github.com/GiovanniKA/tcg-battlelog), que mantém a própria cópia para rodar sem instalar nada.
+Lê o Battle Log do Pokémon TCG Live, o texto que o jogo exporta no fim de cada partida, e devolve dados prontos: quem jogou, quem começou, resultado e motivo, turnos, prizes, mulligans, mão inicial, jogadas e cartas vistas. Python puro, sem dependências. Foi extraído do [tcg-battlelog](https://github.com/GiovanniKA/tcg-battlelog).
 
 ## Usar
 
@@ -27,20 +27,20 @@ Um texto que não é um log completo levanta `LogInvalido`.
 pip install .
 battlelog logs/*.txt                 # uma linha por partida, com o total no fim
 battlelog logs/*.txt --json          # partidas e resumo em JSON
-battlelog partida.txt --anonimizar   # log com os nomes trocados (sem arquivo, lê a entrada padrão)
+battlelog partida.txt --anonimizar   # troca os nomes (sem arquivo, lê a entrada padrão)
 ```
 
 ## Limites
 
-- O log só mostra a sua mão e as suas cartas; do oponente, só o que fica na mesa. Por isso `jogadas` e `cartas_vistas` são do jogador com a mão inicial listada.
+- O log só mostra a sua mão e as suas cartas; do oponente, só o que fica na mesa.
 - Só o texto em inglês, como o jogo exporta. Nome de jogador igual a nome de carta confunde a anonimização.
-- Testado com 10 logs reais em `tests/amostras` (apelidos já trocados). Se um log novo quebrar, vire um teste.
+- Há 10 logs reais em `tests/amostras`. Se um log novo quebrar o leitor, ele vira um teste.
 
 ```bash
 python3 -m unittest discover -s tests -t .
 ```
 
-## Licença e avisos
+## Licença
 
 MIT, veja [LICENSE](LICENSE). Projeto de fã, sem vínculo com The Pokémon Company.
 
